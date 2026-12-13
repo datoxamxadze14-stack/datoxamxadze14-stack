@@ -114,10 +114,12 @@ A QA project focused on account profile update functionality, combining UI autom
 I am committed to continuous professional development through online learning and practical exercises.
 
 ### Microsoft
-- Microsoft Junior QA/Software Tester Professional Certificate — Coursera
+
+- [Microsoft Junior QA/Software Tester Professional Certificate — Coursera](https://www.coursera.org/account/accomplishments/professional-cert/0GYJGN0HUU63)
 
 ### Google
-- Google Cybersecurity Professional Certificate — Coursera
+
+- [Google Cybersecurity Professional Certificate — Coursera](https://www.coursera.org/account/accomplishments/verify/B66F4JN4JG86)
 
 ### Test Automation University
 - Test Automation University — Course Certificate
