@@ -1,16 +1,158 @@
-## Hi there 👋
+# 👋 Hi, I'm an Aspiring QA Engineer!
 
-<!--
-**datoxamxadze14-stack/datoxamxadze14-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Manual QA | QA Automation | Software Quality
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am an aspiring QA Engineer passionate about technology, software quality, problem-solving, and continuous learning. I am building my career in IT and developing practical skills in both Manual Testing and QA Automation through hands-on projects, training, and continuous practice.
+
+Although I am at the beginning of my professional journey, I am highly motivated, adaptable, responsible, and eager to learn. I enjoy facing challenges, investigating problems, identifying defects, and finding ways to improve software quality.
+
+My goal is to join a professional team where I can apply my knowledge, learn from experienced engineers, contribute to meaningful projects, and grow into a reliable QA professional.
+
+I believe that dedication, persistence, and a willingness to learn are essential for success. I am ready to take responsibility, accept feedback, overcome challenges, and prove my abilities through practical work and results.
+
+---
+
+## 🧪 Technical Skills
+
+### 🔍 Manual QA
+- Test Cases and Test Scenarios
+- Functional Testing
+- Smoke Testing
+- Regression Testing
+- Positive and Negative Testing
+- Exploratory Testing Fundamentals
+- Boundary Value Analysis
+- Bug Reporting and Defect Lifecycle
+- Severity and Priority
+- Test Execution and Result Reporting
+- Test Summary Reports
+
+### 🤖 QA Automation
+- Playwright
+- TypeScript
+- UI Test Automation
+- Cross-Browser Testing
+- Assertions and Test Validation
+- Locators and Browser Interaction
+- Automated Regression Testing
+- Data-Driven Testing Fundamentals
+
+### 🌐 API Testing
+- Postman
+- REST API Testing
+- HTTP Methods and Status Codes
+- Request and Response Validation
+- JSON
+- API Assertions
+- Positive and Negative API Scenarios
+
+### 🗄️ SQL and Database Testing
+- SQL Fundamentals
+- SELECT, WHERE, ORDER BY
+- Data Filtering and Sorting
+- Database Validation Concepts
+
+### 🛠️ Tools and Technologies
+- Jira
+- Zephyr
+- Git
+- GitHub
+- GitHub Actions
+- CI/CD Fundamentals
+- Visual Studio Code
+- HTML and CSS Fundamentals
+
+---
+
+## 🚀 Featured Projects
+
+### 🛒 1. E-commerce QA Automation
+
+A QA portfolio project demonstrating practical software testing through UI automation, API validation, manual test cases, and continuous integration.
+
+**Project Highlights**
+- Automated UI testing with Playwright
+- API testing and response validation
+- Manual test case documentation
+- Automated test execution with GitHub Actions
+- Test results and project documentation
+
+**Reported Test Results**
+- UI Tests: 21 passed, 0 failed
+- API Checks: 3 requests, 10 assertions passed
+- Manual Test Cases: 10 passed
+
+🔗 **[View E-commerce QA Automation Project](https://github.com/datoxamxadze14-stack/ecommerce-qa-automation)**
+
+### 👤 2. Account Profile Update QA
+
+A QA project focused on account profile update functionality, combining UI automation, API testing, cross-browser verification, SQL practice, and CI workflows.
+
+**Project Highlights**
+- UI automation using Playwright
+- Cross-browser testing with Chromium, Firefox, and WebKit
+- API test scenarios and validation
+- SQL practice for data validation concepts
+- GitHub Actions workflows
+- Test documentation and reported results
+
+**Reported Test Results**
+- 30 UI/API test results reported as passed
+- 0 failed
+- Cross-browser execution across Chromium, Firefox, and WebKit
+
+*Note: The project's API uses an in-memory mock, and its SQL examples are practice queries rather than queries executed against a production database.*
+
+🔗 **[View Account Profile Update QA Project](https://github.com/datoxamxadze14-stack/account-profile-update-qa)**
+
+---
+
+## 🎓 Certifications & Learning
+
+I am committed to continuous professional development through online learning and practical exercises.
+
+### Microsoft
+- Microsoft Junior QA/Software Tester Professional Certificate — Coursera
+
+### Google
+- Google Cybersecurity Professional Certificate — Coursera
+
+### Test Automation University
+- Test Automation University — Course Certificate
+
+*Certificate titles and completion status should match the credentials displayed in the respective learning platforms.*
+
+---
+
+## 📚 Currently Developing My Skills
+
+- Manual QA methodologies and test design
+- Playwright and TypeScript automation
+- API testing with Postman
+- SQL and data validation
+- Defect tracking and test management with Jira
+- Git and GitHub workflows
+- CI/CD and automated test execution
+- Software testing best practices
+
+---
+
+## 🎯 Career Objective
+
+I am looking for an entry-level opportunity in **Manual QA or QA Automation** where I can contribute my dedication, attention to detail, problem-solving mindset, and enthusiasm for technology.
+
+I understand that professional growth requires continuous learning and practice. I am ready to learn from experienced colleagues, take on new challenges, improve my technical skills, and contribute to the delivery of reliable, high-quality software.
+
+**I may be at the beginning of my IT career, but I am determined to learn, grow, and demonstrate my potential through hard work and real results.**
+
+---
+
+## 🤝 Connect With Me
+
+- **GitHub:** [datoxamxadze14-stack](https://github.com/datoxamxadze14-stack)
+
+Thank you for visiting my profile!
+
+*Learning every day. Testing with purpose. Building quality through practice.*
